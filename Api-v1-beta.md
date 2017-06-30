@@ -1,7 +1,7 @@
 
 ### Get All Video Data
 
-`GET` /api/v1/json/watch?v=XXXXXXXXXXX`
+`GET /api/v1/json/watch?v=XXXXXXXXXXX`
 
 ### Video Info
 
